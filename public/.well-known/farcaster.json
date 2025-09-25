@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "QuickGig",
+    "subtitle": "Built with Zara",
+    "description": "QuickGig is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://548b3145eb554cd59017ab7520f02e9d-k4sc.vercel.app",
+    "splashImageUrl": "https://548b3145eb554cd59017ab7520f02e9d-k4sc.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://548b3145eb554cd59017ab7520f02e9d-k4sc.vercel.app/image.png",
+    "tagline": "QuickGig",
+    "screenshotUrls": [
+      "https://548b3145eb554cd59017ab7520f02e9d-k4sc.vercel.app/screenshot.png",
+      "https://548b3145eb554cd59017ab7520f02e9d-k4sc.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://548b3145eb554cd59017ab7520f02e9d-k4sc.vercel.app/api/webhook"
+  }
+}
